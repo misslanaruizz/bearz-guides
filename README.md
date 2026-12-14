@@ -39,6 +39,8 @@ Guides pratiques et testés pour les freelances et petites agences qui créent, 
 
 - Guides en ligne et entraide en français : https://bearz.fr/web/lab?src=github
 - Exercise track (English) on Skool: https://www.skool.com/bearz-lab-7807/about
+- Kit site vitrine (3 modèles, guide, vérificateur), 49 € : https://bearz.fr/web/kit?src=github
+- Small-business website kit (English), €49: https://bearz.fr/web/en/kit?src=github
 
 No income claims. Questions and corrections welcome via issues.
 
