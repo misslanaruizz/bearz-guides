@@ -6,12 +6,12 @@ Guides pratiques et testés pour les freelances et petites agences qui créent, 
 ## Français
 
 - [Checklist : 12 points à vérifier avant de livrer un site à un client](fr/checklist-livraison-12-points.md)
-- [Ton site en ligne gratuitement en 10 étapes (Cloudflare Pages)](fr/cloudflare-pages-10-etapes.md)
+- [Votre site en ligne gratuitement en 10 étapes (Cloudflare Pages)](fr/cloudflare-pages-10-etapes.md)
 - [Un devis clair qui évite les litiges : 7 points](fr/devis-clair-en-7-points.md)
 - [E-mail pro qui arrive en boîte de réception : SPF, DKIM, DMARC en 8 étapes](fr/email-pro-spf-dkim-dmarc.md)
 - [La fiche Google d'un commerce qui apporte des appels : 7 actions](fr/fiche-google-entreprise.md)
 - [Un formulaire de contact sans spam et sans perte de messages : 7 points](fr/formulaire-anti-spam.md)
-- [Des images qui ne ralentissent plus ton site : 7 réglages](fr/images-rapides.md)
+- [Des images qui ne ralentissent plus votre site : 7 réglages](fr/images-rapides.md)
 - [Mesurer l'audience d'un site sans bandeau cookies : 7 étapes](fr/mesurer-audience-sans-cookie.md)
 - [Une sauvegarde qui n'a jamais été restaurée n'existe pas](fr/sauvegarde-restauration.md)
 - [Sécuriser un site vitrine en 15 minutes : les en-têtes HTTP](fr/securite-en-tetes-http.md)
